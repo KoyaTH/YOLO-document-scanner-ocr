@@ -1,4 +1,4 @@
-# Scanner de documentos – Câmara
+# Scanner de documentos
 
 Transforma **fotos de documentos** em **PDF pesquisável** (dá para buscar palavras com Ctrl+F),
 com OCR em português. Feito para digitalizar ofícios, atas, requerimentos etc.
@@ -27,7 +27,7 @@ Isso instala o Tesseract (motor de OCR), as bibliotecas Python e o idioma portug
 
 **Cada foto vira um PDF** (fotos soltas numa pasta):
 ```powershell
-python scanner.py C:\fotos --saida C:\digitalizados
+python scanner.py "C:\fotos" --saida C:\digitalizados
 ```
 
 **Documento com várias páginas** – junta todas as fotos da pasta num PDF só, na ordem dos nomes
@@ -70,7 +70,7 @@ python scanner.py --webcam 0 --nome "Oficio 127-2026"
 - `relatorio.csv` – abre no Excel: uma linha por página, com o status **ok** ou **REVISAR** e o motivo;
 - `_paginas\` – as imagens já tratadas de cada página (pode apagar depois de conferir).
 
-## Dicas para o estagiário tirar boas fotos
+## Dicas
 - **Fundo escuro** (mesa escura, pasta preta, cartolina) ajuda muito a achar a borda da folha.
 - A folha **inteira** na foto, com um pouco de mesa aparecendo em volta.
 - Boa luz, **sem flash** (o flash deixa um reflexo que apaga o texto) e sem sombra do celular em cima.
