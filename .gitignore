@@ -1,0 +1,20 @@
+# Documentos e resultados: NUNCA subir (podem conter documentos da Câmara)
+fotos/
+digitalizados/
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.heic
+*.pdf
+*.csv
+
+# Arquivos de idioma do Tesseract (o instalar.ps1 baixa)
+tessdata/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
